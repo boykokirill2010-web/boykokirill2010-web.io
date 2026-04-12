@@ -1,0 +1,10 @@
+/* Настройки для блока контактов */
+.contacts {
+  text-align: center;
+}
+.contacts a:link {
+  color: orange;
+}
+.contacts a:visited {
+  color: red;
+}

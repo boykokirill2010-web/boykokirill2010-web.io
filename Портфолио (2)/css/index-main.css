@@ -1,0 +1,39 @@
+
+/* Общие стили для разделов */
+section {
+  padding: 2.5rem 0;
+  background: rgb(0, 0, 0, 0.7);
+  margin: 0px 300px 0px 300px;
+  margin-bottom: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+section:hover {
+  transform: scale(1.02);
+}
+h2 {
+  color: #ffffff;
+  margin-bottom: 2rem;
+  text-align: center;
+  font-size: 2rem;
+  position: relative;
+  padding-bottom: 0.8rem;
+}
+h2:after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 4px;
+  background: yellow;
+  border-radius: 2px;
+}
+.text {
+  text-align: center;
+}
+p{
+  text-align: center;
+}

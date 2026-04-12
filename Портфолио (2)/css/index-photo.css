@@ -1,0 +1,13 @@
+/* Стили для фото-аватарки */
+.profile-avatar {
+  width: 150px;
+  height: 150px;
+  border: 2px solid yellow;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+.profile-avatar:hover {
+  transform: scale(1.1);
+}

@@ -1,0 +1,19 @@
+/* Стили для шапки портфолио */
+header {
+  background: rgba(100, 100, 100);
+  color: white;
+  padding: 3rem 0;
+  text-align: center;
+  border-bottom: 5px solid yellow;
+  margin-bottom: 2rem;
+}
+header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  color: white;
+}
+header p {
+  font-size: 1.2rem;
+  color: white;
+  margin-bottom: 1.5rem;
+}
